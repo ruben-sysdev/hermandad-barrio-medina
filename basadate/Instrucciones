@@ -1,0 +1,1 @@
+Para ejecutar la el backup base de datos utilizar este comando: psql -U postgres -d su_bd -f HermandadBarrio.sql
